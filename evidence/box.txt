@@ -1,0 +1,12 @@
+Fly Sprite and Box connector | synthetic statement | separate test publisher and read-only agent
+26 Dec 2026, 15:12:29 IST | synthetic revision 1 | POST 201 | file created
+26 Dec 2026, 15:12:29 IST | GET 200 | Box via Sprite checked 2026-12-26 | 14 rows | $60.00 after cancellation | $42.00 refunded | $18.00 open | Aurora TV ready / Snowglobe Studio refunded / Evergreen Backup active
+26 Dec 2026, 15:13:09 IST | GET 200 | Box via Sprite unchanged 2026-12-26 | 14 rows | $60.00 after cancellation | $42.00 refunded | $18.00 open | Aurora TV ready / Snowglobe Studio refunded / Evergreen Backup active
+26 Dec 2026, 15:13:10 IST | synthetic revision 2 | POST 201 | same file, new version
+26 Dec 2026, 15:13:10 IST | GET 200 | Box via Sprite checked 2026-12-29 | 15 rows | $60.00 after cancellation | $48.00 refunded | $12.00 open | Aurora TV updated / Snowglobe Studio refunded / Evergreen Backup active
+26 Dec 2026, 15:13:51 IST | Fly status suspended | next read resumes the same Sprite
+26 Dec 2026, 15:14:31 IST | synthetic revision 3 | POST 201 | same file, new version
+26 Dec 2026, 15:14:31 IST | GET 200 | Box via Sprite checked 2027-01-05 | 16 rows | $60.00 after cancellation | $60.00 refunded | $0.00 open | Aurora TV withdrawn / Snowglobe Studio refunded / Evergreen Backup active
+26 Dec 2026, 15:14:32 IST | synthetic revision 4 | POST 201 | same file, new version
+26 Dec 2026, 15:14:33 IST | GET 200 | Box via Sprite checked 2027-01-06 | HOLD | Changed evidence: AR-01 | Last verified 2027-01-05 | no draft
+26 Dec 2026, 15:16:47 IST | PASS | access removed, read refused, state unchanged, draft unavailable

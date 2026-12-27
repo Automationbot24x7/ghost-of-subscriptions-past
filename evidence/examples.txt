@@ -1,0 +1,14 @@
+1. Three split credits | ready $32.99 → withdrawn $0.00
+2. One cent left | ready $8.65 → updated $0.01
+3. Last covered day | clear $0.00 → clear $0.00
+4. Changed debit ID | ready $30.00 → hold $30.00
+5. Repeated receipt | ready $5.50 → stopped (Two charges cite one receipt)
+6. Same name, separate plans | ready $18.05 → unchanged $18.05
+7. Receipt amount differs | ready $21.00 → stopped (Receipt does not match charge)
+8. Credit exceeds debit | ready $9.00 → stopped (Refund does not reconcile)
+9. Late cancellation proof | active $0.00 → ready $19.21
+10. Same day, two receipts | ready $11.50 → updated $11.50
+11. Refund moved across months | refunded $0.00 → hold $0.00
+12. Late credit, active plan | ready $64.08 → updated $38.07
+13. Four checks | ready $44.62 → withdrawn $0.00 → hold $0.00 → refunded $0.00
+Local files written under .runs/examples-*

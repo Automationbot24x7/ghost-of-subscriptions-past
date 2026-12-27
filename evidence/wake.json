@@ -1,0 +1,25 @@
+{
+  "suspended": "27 Dec 2026, 10:07:17 IST",
+  "automation": {
+    "scheduled": "27 Dec 2026, 10:08:00 IST",
+    "triggered": "27 Dec 2026, 10:08:00 IST",
+    "finished": "27 Dec 2026, 10:08:01 IST",
+    "exitCode": 0,
+    "after": "sleep_if_woken",
+    "timezone": "Asia/Kolkata",
+    "schedule": "8 10 27 12 *"
+  },
+  "trial": {
+    "seeded": "27 Dec 2026, 10:06:48 IST",
+    "cents": 4100,
+    "open": 3099,
+    "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+    "before": "c5f5b4e15e4ca86615462ce5476baecb29ec63c74b13006caad0cdcbc6aa6e22",
+    "started": "27 Dec 2026, 10:08:01 IST",
+    "recovered": "c5f5b4e15e4ca86615462ce5476baecb29ec63c74b13006caad0cdcbc6aa6e22",
+    "after": "c9e16268adf0ead9d3132b85ae50027b2dcd545f28ac663df6c3fc4bb0719c14",
+    "action": "withdrawn",
+    "remaining": 0,
+    "finished": "27 Dec 2026, 10:08:01 IST"
+  }
+}

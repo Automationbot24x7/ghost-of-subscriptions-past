@@ -1,0 +1,48 @@
+{
+  "format": "ghost-v1",
+  "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+  "trace": "0accb675c7515a9130a3d9128b512c42c9075d3248d4d003295dcaa8bb5bb7e9",
+  "denied": "27 Dec 2026, 09:42:06 IST",
+  "checkpoints": [
+    {
+      "stamp": "27 Dec 2026, 09:40:50 IST",
+      "inputs": {
+        "services": "5a8fcac2a8a1c6cf88fc6d717389351a0f811fc050cd263b4fc2939bc6e36c90",
+        "charges": "79fc9384cf85ed955d7edec79f8abee03f02af409a0630ea7a8dcaf821bbc931",
+        "receipts": "8ece19bc00b9cdddd5d707a265d7c5d1f3283c9636317ca9ab31cec2827f6889",
+        "credits": "76a501f9a5f54c7a07eaa973fc1fda28da0b4db38c500b7ce225367eb52307e8"
+      },
+      "state": "e4f7f7fb51c3f7a89e6303bc4640a64f7fdb27625d551cad40b59155eeeb13e3"
+    },
+    {
+      "stamp": "27 Dec 2026, 09:41:19 IST",
+      "inputs": {
+        "services": "5a8fcac2a8a1c6cf88fc6d717389351a0f811fc050cd263b4fc2939bc6e36c90",
+        "charges": "79fc9384cf85ed955d7edec79f8abee03f02af409a0630ea7a8dcaf821bbc931",
+        "receipts": "8ece19bc00b9cdddd5d707a265d7c5d1f3283c9636317ca9ab31cec2827f6889",
+        "credits": "3c0154eb21de062eeceaa50ccef4a7fef447fb577c651c691fd97ed400e3e537"
+      },
+      "state": "4610f1c2df252200fbb97c845a5ea33a15b23bece413ead4316e072aec1f6351"
+    },
+    {
+      "stamp": "27 Dec 2026, 09:41:26 IST",
+      "inputs": {
+        "services": "5a8fcac2a8a1c6cf88fc6d717389351a0f811fc050cd263b4fc2939bc6e36c90",
+        "charges": "79fc9384cf85ed955d7edec79f8abee03f02af409a0630ea7a8dcaf821bbc931",
+        "receipts": "8ece19bc00b9cdddd5d707a265d7c5d1f3283c9636317ca9ab31cec2827f6889",
+        "credits": "80a14e6ce3071def072302da66f906ae8aba7ff45b0796506fb9578df4112a74"
+      },
+      "state": "6f61816f17ab6a2b29f93ee53d73aa7bbe701c080c6c62779dcd180e94fbda86"
+    },
+    {
+      "stamp": "27 Dec 2026, 09:41:33 IST",
+      "inputs": {
+        "services": "5a8fcac2a8a1c6cf88fc6d717389351a0f811fc050cd263b4fc2939bc6e36c90",
+        "charges": "79fc9384cf85ed955d7edec79f8abee03f02af409a0630ea7a8dcaf821bbc931",
+        "receipts": "8ece19bc00b9cdddd5d707a265d7c5d1f3283c9636317ca9ab31cec2827f6889",
+        "credits": "73cdf6d5e39743abb3906061adaf470ccbcd1ba25a72c2173fd9d951135bcf2d"
+      },
+      "state": "317802ed7a8a1e0f01b2ec129f785cc33b15c2bbad0216632d9b0c9db107b4a8"
+    }
+  ]
+}

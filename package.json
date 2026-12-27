@@ -1,0 +1,12 @@
+{
+  "name": "fly-hackmas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:ui": "node test/browser.mjs && node test/stage.mjs",
+    "test:site": "node test/site.mjs"
+  },
+  "devDependencies": {"playwright-core": "1.66.0"}
+}

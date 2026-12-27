@@ -1,0 +1,5 @@
+PASS  16 input hashes, four complete decisions, trace and bundled decision code
+SHA-256  c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549  decision code in this build
+PASS  check 3 rejected a changed reference in a local copy
+PASS  check 3 rejected a changed receipt in a local copy
+Local consistency only. Fly and Box have not signed this export.

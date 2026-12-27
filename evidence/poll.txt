@@ -1,0 +1,5 @@
+Local file checked 2026-12-26 | 14 rows | $60.00 after cancellation | $42.00 refunded | $18.00 open | Aurora TV ready / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2026-12-29 | 15 rows | $60.00 after cancellation | $48.00 refunded | $12.00 open | Aurora TV updated / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2027-01-05 | 16 rows | $60.00 after cancellation | $60.00 refunded | $0.00 open | Aurora TV withdrawn / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2027-01-06 | HOLD | Changed evidence: AR-01 | Last verified 2027-01-05 | no draft
+PASS • four local reads of a changing inbox at 10-second intervals

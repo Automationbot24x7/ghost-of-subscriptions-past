@@ -1,0 +1,798 @@
+[
+  {
+    "last": {
+      "asOf": "2026-12-26",
+      "currency": "USD",
+      "plans": [
+        {
+          "id": "aurora",
+          "name": "Aurora TV",
+          "end": "2026-10-31",
+          "confirmation": "AT-731"
+        },
+        {
+          "id": "globe",
+          "name": "Snowglobe Studio",
+          "end": "2026-11-30",
+          "confirmation": "SS-225"
+        },
+        {
+          "id": "pine",
+          "name": "Evergreen Backup"
+        }
+      ],
+      "entries": [
+        {
+          "id": "A-09",
+          "plan": "aurora",
+          "date": "2026-09-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-09",
+          "plan": "globe",
+          "date": "2026-09-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-09",
+          "plan": "pine",
+          "date": "2026-09-11",
+          "cents": 900
+        },
+        {
+          "id": "A-10",
+          "plan": "aurora",
+          "date": "2026-10-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-10",
+          "plan": "globe",
+          "date": "2026-10-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-10",
+          "plan": "pine",
+          "date": "2026-10-11",
+          "cents": 900
+        },
+        {
+          "id": "A-11",
+          "plan": "aurora",
+          "date": "2026-11-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-11",
+          "plan": "globe",
+          "date": "2026-11-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-11",
+          "plan": "pine",
+          "date": "2026-11-11",
+          "cents": 900
+        },
+        {
+          "id": "AR-11",
+          "plan": "aurora",
+          "date": "2026-11-14",
+          "cents": -1800,
+          "refundOf": "A-11"
+        },
+        {
+          "id": "A-12",
+          "plan": "aurora",
+          "date": "2026-12-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-12",
+          "plan": "globe",
+          "date": "2026-12-04",
+          "cents": 2400
+        },
+        {
+          "id": "GR-12",
+          "plan": "globe",
+          "date": "2026-12-06",
+          "cents": -2400,
+          "refundOf": "G-12"
+        },
+        {
+          "id": "P-12",
+          "plan": "pine",
+          "date": "2026-12-11",
+          "cents": 900
+        }
+      ]
+    },
+    "hold": null,
+    "history": [
+      {
+        "asOf": "2026-12-26",
+        "count": 14,
+        "gross": 6000,
+        "returned": 4200,
+        "open": 1800,
+        "cleared": [],
+        "revised": [],
+        "decisions": [
+          {
+            "plan": "aurora",
+            "action": "ready",
+            "open": 1800,
+            "prior": 0
+          },
+          {
+            "plan": "globe",
+            "action": "refunded",
+            "open": 0,
+            "prior": 0
+          },
+          {
+            "plan": "pine",
+            "action": "active",
+            "open": 0,
+            "prior": 0
+          }
+        ],
+        "resumed": false
+      }
+    ]
+  },
+  {
+    "last": {
+      "asOf": "2026-12-29",
+      "currency": "USD",
+      "plans": [
+        {
+          "id": "aurora",
+          "name": "Aurora TV",
+          "end": "2026-10-31",
+          "confirmation": "AT-731"
+        },
+        {
+          "id": "globe",
+          "name": "Snowglobe Studio",
+          "end": "2026-11-30",
+          "confirmation": "SS-225"
+        },
+        {
+          "id": "pine",
+          "name": "Evergreen Backup"
+        }
+      ],
+      "entries": [
+        {
+          "id": "A-09",
+          "plan": "aurora",
+          "date": "2026-09-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-09",
+          "plan": "globe",
+          "date": "2026-09-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-09",
+          "plan": "pine",
+          "date": "2026-09-11",
+          "cents": 900
+        },
+        {
+          "id": "A-10",
+          "plan": "aurora",
+          "date": "2026-10-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-10",
+          "plan": "globe",
+          "date": "2026-10-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-10",
+          "plan": "pine",
+          "date": "2026-10-11",
+          "cents": 900
+        },
+        {
+          "id": "A-11",
+          "plan": "aurora",
+          "date": "2026-11-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-11",
+          "plan": "globe",
+          "date": "2026-11-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-11",
+          "plan": "pine",
+          "date": "2026-11-11",
+          "cents": 900
+        },
+        {
+          "id": "AR-11",
+          "plan": "aurora",
+          "date": "2026-11-14",
+          "cents": -1800,
+          "refundOf": "A-11"
+        },
+        {
+          "id": "A-12",
+          "plan": "aurora",
+          "date": "2026-12-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-12",
+          "plan": "globe",
+          "date": "2026-12-04",
+          "cents": 2400
+        },
+        {
+          "id": "GR-12",
+          "plan": "globe",
+          "date": "2026-12-06",
+          "cents": -2400,
+          "refundOf": "G-12"
+        },
+        {
+          "id": "P-12",
+          "plan": "pine",
+          "date": "2026-12-11",
+          "cents": 900
+        },
+        {
+          "id": "AR-12",
+          "plan": "aurora",
+          "date": "2026-12-29",
+          "cents": -600,
+          "refundOf": "A-12"
+        }
+      ]
+    },
+    "hold": null,
+    "history": [
+      {
+        "asOf": "2026-12-26",
+        "count": 14,
+        "gross": 6000,
+        "returned": 4200,
+        "open": 1800,
+        "cleared": [],
+        "revised": [],
+        "decisions": [
+          {
+            "plan": "aurora",
+            "action": "ready",
+            "open": 1800,
+            "prior": 0
+          },
+          {
+            "plan": "globe",
+            "action": "refunded",
+            "open": 0,
+            "prior": 0
+          },
+          {
+            "plan": "pine",
+            "action": "active",
+            "open": 0,
+            "prior": 0
+          }
+        ],
+        "resumed": false
+      },
+      {
+        "asOf": "2026-12-29",
+        "count": 15,
+        "gross": 6000,
+        "returned": 4800,
+        "open": 1200,
+        "cleared": [],
+        "revised": [
+          "A-12"
+        ],
+        "decisions": [
+          {
+            "plan": "aurora",
+            "action": "updated",
+            "open": 1200,
+            "prior": 1800
+          },
+          {
+            "plan": "globe",
+            "action": "refunded",
+            "open": 0,
+            "prior": 0
+          },
+          {
+            "plan": "pine",
+            "action": "active",
+            "open": 0,
+            "prior": 0
+          }
+        ],
+        "resumed": false
+      }
+    ]
+  },
+  {
+    "last": {
+      "asOf": "2027-01-05",
+      "currency": "USD",
+      "plans": [
+        {
+          "id": "aurora",
+          "name": "Aurora TV",
+          "end": "2026-10-31",
+          "confirmation": "AT-731"
+        },
+        {
+          "id": "globe",
+          "name": "Snowglobe Studio",
+          "end": "2026-11-30",
+          "confirmation": "SS-225"
+        },
+        {
+          "id": "pine",
+          "name": "Evergreen Backup"
+        }
+      ],
+      "entries": [
+        {
+          "id": "A-09",
+          "plan": "aurora",
+          "date": "2026-09-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-09",
+          "plan": "globe",
+          "date": "2026-09-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-09",
+          "plan": "pine",
+          "date": "2026-09-11",
+          "cents": 900
+        },
+        {
+          "id": "A-10",
+          "plan": "aurora",
+          "date": "2026-10-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-10",
+          "plan": "globe",
+          "date": "2026-10-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-10",
+          "plan": "pine",
+          "date": "2026-10-11",
+          "cents": 900
+        },
+        {
+          "id": "A-11",
+          "plan": "aurora",
+          "date": "2026-11-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-11",
+          "plan": "globe",
+          "date": "2026-11-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-11",
+          "plan": "pine",
+          "date": "2026-11-11",
+          "cents": 900
+        },
+        {
+          "id": "AR-11",
+          "plan": "aurora",
+          "date": "2026-11-14",
+          "cents": -1800,
+          "refundOf": "A-11"
+        },
+        {
+          "id": "A-12",
+          "plan": "aurora",
+          "date": "2026-12-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-12",
+          "plan": "globe",
+          "date": "2026-12-04",
+          "cents": 2400
+        },
+        {
+          "id": "GR-12",
+          "plan": "globe",
+          "date": "2026-12-06",
+          "cents": -2400,
+          "refundOf": "G-12"
+        },
+        {
+          "id": "P-12",
+          "plan": "pine",
+          "date": "2026-12-11",
+          "cents": 900
+        },
+        {
+          "id": "AR-12",
+          "plan": "aurora",
+          "date": "2026-12-29",
+          "cents": -600,
+          "refundOf": "A-12"
+        },
+        {
+          "id": "AR-01",
+          "plan": "aurora",
+          "date": "2027-01-05",
+          "cents": -1200,
+          "refundOf": "A-12"
+        }
+      ]
+    },
+    "hold": null,
+    "history": [
+      {
+        "asOf": "2026-12-26",
+        "count": 14,
+        "gross": 6000,
+        "returned": 4200,
+        "open": 1800,
+        "cleared": [],
+        "revised": [],
+        "decisions": [
+          {
+            "plan": "aurora",
+            "action": "ready",
+            "open": 1800,
+            "prior": 0
+          },
+          {
+            "plan": "globe",
+            "action": "refunded",
+            "open": 0,
+            "prior": 0
+          },
+          {
+            "plan": "pine",
+            "action": "active",
+            "open": 0,
+            "prior": 0
+          }
+        ],
+        "resumed": false
+      },
+      {
+        "asOf": "2026-12-29",
+        "count": 15,
+        "gross": 6000,
+        "returned": 4800,
+        "open": 1200,
+        "cleared": [],
+        "revised": [
+          "A-12"
+        ],
+        "decisions": [
+          {
+            "plan": "aurora",
+            "action": "updated",
+            "open": 1200,
+            "prior": 1800
+          },
+          {
+            "plan": "globe",
+            "action": "refunded",
+            "open": 0,
+            "prior": 0
+          },
+          {
+            "plan": "pine",
+            "action": "active",
+            "open": 0,
+            "prior": 0
+          }
+        ],
+        "resumed": false
+      },
+      {
+        "asOf": "2027-01-05",
+        "count": 16,
+        "gross": 6000,
+        "returned": 6000,
+        "open": 0,
+        "cleared": [
+          "A-12"
+        ],
+        "revised": [],
+        "decisions": [
+          {
+            "plan": "aurora",
+            "action": "withdrawn",
+            "open": 0,
+            "prior": 1200
+          },
+          {
+            "plan": "globe",
+            "action": "refunded",
+            "open": 0,
+            "prior": 0
+          },
+          {
+            "plan": "pine",
+            "action": "active",
+            "open": 0,
+            "prior": 0
+          }
+        ],
+        "resumed": false
+      }
+    ]
+  },
+  {
+    "last": {
+      "asOf": "2027-01-05",
+      "currency": "USD",
+      "plans": [
+        {
+          "id": "aurora",
+          "name": "Aurora TV",
+          "end": "2026-10-31",
+          "confirmation": "AT-731"
+        },
+        {
+          "id": "globe",
+          "name": "Snowglobe Studio",
+          "end": "2026-11-30",
+          "confirmation": "SS-225"
+        },
+        {
+          "id": "pine",
+          "name": "Evergreen Backup"
+        }
+      ],
+      "entries": [
+        {
+          "id": "A-09",
+          "plan": "aurora",
+          "date": "2026-09-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-09",
+          "plan": "globe",
+          "date": "2026-09-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-09",
+          "plan": "pine",
+          "date": "2026-09-11",
+          "cents": 900
+        },
+        {
+          "id": "A-10",
+          "plan": "aurora",
+          "date": "2026-10-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-10",
+          "plan": "globe",
+          "date": "2026-10-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-10",
+          "plan": "pine",
+          "date": "2026-10-11",
+          "cents": 900
+        },
+        {
+          "id": "A-11",
+          "plan": "aurora",
+          "date": "2026-11-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-11",
+          "plan": "globe",
+          "date": "2026-11-04",
+          "cents": 2400
+        },
+        {
+          "id": "P-11",
+          "plan": "pine",
+          "date": "2026-11-11",
+          "cents": 900
+        },
+        {
+          "id": "AR-11",
+          "plan": "aurora",
+          "date": "2026-11-14",
+          "cents": -1800,
+          "refundOf": "A-11"
+        },
+        {
+          "id": "A-12",
+          "plan": "aurora",
+          "date": "2026-12-03",
+          "cents": 1800
+        },
+        {
+          "id": "G-12",
+          "plan": "globe",
+          "date": "2026-12-04",
+          "cents": 2400
+        },
+        {
+          "id": "GR-12",
+          "plan": "globe",
+          "date": "2026-12-06",
+          "cents": -2400,
+          "refundOf": "G-12"
+        },
+        {
+          "id": "P-12",
+          "plan": "pine",
+          "date": "2026-12-11",
+          "cents": 900
+        },
+        {
+          "id": "AR-12",
+          "plan": "aurora",
+          "date": "2026-12-29",
+          "cents": -600,
+          "refundOf": "A-12"
+        },
+        {
+          "id": "AR-01",
+          "plan": "aurora",
+          "date": "2027-01-05",
+          "cents": -1200,
+          "refundOf": "A-12"
+        }
+      ]
+    },
+    "hold": {
+      "asOf": "2027-01-06",
+      "issues": [
+        {
+          "id": "AR-01",
+          "before": {
+            "id": "AR-01",
+            "plan": "aurora",
+            "date": "2027-01-05",
+            "cents": -1200,
+            "refundOf": "A-12"
+          },
+          "after": {
+            "id": "AR-01",
+            "plan": "aurora",
+            "date": "2027-01-05",
+            "cents": -1200,
+            "refundOf": "A-10"
+          }
+        }
+      ]
+    },
+    "history": [
+      {
+        "asOf": "2026-12-26",
+        "count": 14,
+        "gross": 6000,
+        "returned": 4200,
+        "open": 1800,
+        "cleared": [],
+        "revised": [],
+        "decisions": [
+          {
+            "plan": "aurora",
+            "action": "ready",
+            "open": 1800,
+            "prior": 0
+          },
+          {
+            "plan": "globe",
+            "action": "refunded",
+            "open": 0,
+            "prior": 0
+          },
+          {
+            "plan": "pine",
+            "action": "active",
+            "open": 0,
+            "prior": 0
+          }
+        ],
+        "resumed": false
+      },
+      {
+        "asOf": "2026-12-29",
+        "count": 15,
+        "gross": 6000,
+        "returned": 4800,
+        "open": 1200,
+        "cleared": [],
+        "revised": [
+          "A-12"
+        ],
+        "decisions": [
+          {
+            "plan": "aurora",
+            "action": "updated",
+            "open": 1200,
+            "prior": 1800
+          },
+          {
+            "plan": "globe",
+            "action": "refunded",
+            "open": 0,
+            "prior": 0
+          },
+          {
+            "plan": "pine",
+            "action": "active",
+            "open": 0,
+            "prior": 0
+          }
+        ],
+        "resumed": false
+      },
+      {
+        "asOf": "2027-01-05",
+        "count": 16,
+        "gross": 6000,
+        "returned": 6000,
+        "open": 0,
+        "cleared": [
+          "A-12"
+        ],
+        "revised": [],
+        "decisions": [
+          {
+            "plan": "aurora",
+            "action": "withdrawn",
+            "open": 0,
+            "prior": 1200
+          },
+          {
+            "plan": "globe",
+            "action": "refunded",
+            "open": 0,
+            "prior": 0
+          },
+          {
+            "plan": "pine",
+            "action": "active",
+            "open": 0,
+            "prior": 0
+          }
+        ],
+        "resumed": false
+      }
+    ]
+  }
+]

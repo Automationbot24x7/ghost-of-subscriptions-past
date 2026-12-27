@@ -1,0 +1,56 @@
+{
+  "timing": {
+    "sleepBefore": 1798349562043,
+    "sleepAfter": 1798349589571,
+    "scheduled": 1798349700000,
+    "triggered": 1798349700000,
+    "completed": 1798349705000,
+    "exitCode": 0,
+    "asleepAgain": 1798349737439,
+    "timersRemaining": 0
+  },
+  "extra": {
+    "index": 4,
+    "started": 1798349812283,
+    "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+    "before": "3ae8abea7f13146c50d28363235544a5a5ceb3ee899497c424eea53f54fe633a",
+    "gets": 12,
+    "successes": 12,
+    "documents": {
+      "services": {
+        "modified": 1798349341000,
+        "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+        "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+        "revision": "same"
+      },
+      "charges": {
+        "modified": 1798349341000,
+        "sha256": "f0fac68378f9ee511d99f4f03d6034ac726e9d8ed7d17dc0e735ddb459cd6774",
+        "sha1": "7102ee5ba25559ae1cc68c2dc33d7d5cbfde5837",
+        "revision": "same"
+      },
+      "receipts": {
+        "modified": 1798349342000,
+        "sha256": "73f89319797e024e9a6537a40e2e638ca5ef204feb83adca16074d4bfd46374f",
+        "sha1": "5e660a987d9f5e1787f721b15400ffd78f9b6fe8",
+        "revision": "same"
+      },
+      "credits": {
+        "modified": 1798349799000,
+        "sha256": "b98faa8b904075d6a66cb99217d643991293a550ee90a96def07d63d7feff34c",
+        "sha1": "f5b3e320de6533047d05b260b8caa38bee9617c2",
+        "revision": "new"
+      }
+    },
+    "open": 893,
+    "outcome": "hold",
+    "changes": [
+      "F-72",
+      "F-73"
+    ],
+    "draftFor": [],
+    "after": "cfc2697890dc82f6538fc8768583ac66d20e28589eee27158ad4b5678565fa6f",
+    "inquiry": false,
+    "finished": 1798349815650
+  }
+}

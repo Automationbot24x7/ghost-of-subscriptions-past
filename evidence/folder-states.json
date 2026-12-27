@@ -1,0 +1,822 @@
+{
+  "runs": [
+    {
+      "stamp": "27 Dec 2026, 09:40:50 IST",
+      "files": {
+        "services": {
+          "type": "services",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "radio",
+              "end": "2026-11-30",
+              "confirmation": "LR-404"
+            },
+            {
+              "id": "atlas",
+              "end": null,
+              "confirmation": null
+            }
+          ]
+        },
+        "charges": {
+          "type": "charges",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "T-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463,
+              "receipt": "R-71"
+            },
+            {
+              "id": "T-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463,
+              "receipt": "R-72"
+            },
+            {
+              "id": "T-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925,
+              "receipt": "R-73"
+            }
+          ]
+        },
+        "receipts": {
+          "type": "receipts",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "R-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463
+            },
+            {
+              "id": "R-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463
+            },
+            {
+              "id": "R-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925
+            }
+          ]
+        },
+        "credits": {
+          "type": "credits",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "F-71",
+              "plan": "radio",
+              "date": "2026-12-26",
+              "cents": 1001,
+              "refundOf": "T-72"
+            }
+          ],
+          "asOf": "2026-12-27"
+        }
+      },
+      "state": {
+        "last": {
+          "asOf": "2026-12-27",
+          "currency": "USD",
+          "plans": [
+            {
+              "id": "radio",
+              "end": "2026-11-30",
+              "confirmation": "LR-404",
+              "name": "Lantern Radio"
+            },
+            {
+              "id": "atlas",
+              "end": null,
+              "confirmation": null,
+              "name": "Atlas Maps"
+            }
+          ],
+          "entries": [
+            {
+              "id": "T-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463,
+              "receipt": "R-71"
+            },
+            {
+              "id": "T-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463,
+              "receipt": "R-72"
+            },
+            {
+              "id": "T-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925,
+              "receipt": "R-73"
+            },
+            {
+              "id": "F-71",
+              "plan": "radio",
+              "date": "2026-12-26",
+              "cents": -1001,
+              "refundOf": "T-72"
+            }
+          ]
+        },
+        "hold": null,
+        "history": [
+          {
+            "asOf": "2026-12-27",
+            "count": 4,
+            "gross": 5463,
+            "returned": 1001,
+            "open": 4462,
+            "cleared": [],
+            "revised": [],
+            "decisions": [
+              {
+                "plan": "radio",
+                "action": "ready",
+                "open": 4462,
+                "prior": 0
+              },
+              {
+                "plan": "atlas",
+                "action": "active",
+                "open": 0,
+                "prior": 0
+              }
+            ],
+            "resumed": false
+          }
+        ]
+      }
+    },
+    {
+      "stamp": "27 Dec 2026, 09:41:19 IST",
+      "files": {
+        "services": {
+          "type": "services",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "radio",
+              "end": "2026-11-30",
+              "confirmation": "LR-404"
+            },
+            {
+              "id": "atlas",
+              "end": null,
+              "confirmation": null
+            }
+          ]
+        },
+        "charges": {
+          "type": "charges",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "T-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463,
+              "receipt": "R-71"
+            },
+            {
+              "id": "T-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463,
+              "receipt": "R-72"
+            },
+            {
+              "id": "T-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925,
+              "receipt": "R-73"
+            }
+          ]
+        },
+        "receipts": {
+          "type": "receipts",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "R-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463
+            },
+            {
+              "id": "R-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463
+            },
+            {
+              "id": "R-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925
+            }
+          ]
+        },
+        "credits": {
+          "type": "credits",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "F-71",
+              "plan": "radio",
+              "date": "2026-12-26",
+              "cents": 1001,
+              "refundOf": "T-72"
+            },
+            {
+              "id": "F-72",
+              "plan": "radio",
+              "date": "2026-12-29",
+              "cents": 4462,
+              "refundOf": "T-72"
+            }
+          ],
+          "asOf": "2026-12-30"
+        }
+      },
+      "state": {
+        "last": {
+          "asOf": "2026-12-30",
+          "currency": "USD",
+          "plans": [
+            {
+              "id": "radio",
+              "end": "2026-11-30",
+              "confirmation": "LR-404",
+              "name": "Lantern Radio"
+            },
+            {
+              "id": "atlas",
+              "end": null,
+              "confirmation": null,
+              "name": "Atlas Maps"
+            }
+          ],
+          "entries": [
+            {
+              "id": "T-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463,
+              "receipt": "R-71"
+            },
+            {
+              "id": "T-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463,
+              "receipt": "R-72"
+            },
+            {
+              "id": "T-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925,
+              "receipt": "R-73"
+            },
+            {
+              "id": "F-71",
+              "plan": "radio",
+              "date": "2026-12-26",
+              "cents": -1001,
+              "refundOf": "T-72"
+            },
+            {
+              "id": "F-72",
+              "plan": "radio",
+              "date": "2026-12-29",
+              "cents": -4462,
+              "refundOf": "T-72"
+            }
+          ]
+        },
+        "hold": null,
+        "history": [
+          {
+            "asOf": "2026-12-27",
+            "count": 4,
+            "gross": 5463,
+            "returned": 1001,
+            "open": 4462,
+            "cleared": [],
+            "revised": [],
+            "decisions": [
+              {
+                "plan": "radio",
+                "action": "ready",
+                "open": 4462,
+                "prior": 0
+              },
+              {
+                "plan": "atlas",
+                "action": "active",
+                "open": 0,
+                "prior": 0
+              }
+            ],
+            "resumed": false
+          },
+          {
+            "asOf": "2026-12-30",
+            "count": 5,
+            "gross": 5463,
+            "returned": 5463,
+            "open": 0,
+            "cleared": [
+              "T-72"
+            ],
+            "revised": [],
+            "decisions": [
+              {
+                "plan": "radio",
+                "action": "withdrawn",
+                "open": 0,
+                "prior": 4462
+              },
+              {
+                "plan": "atlas",
+                "action": "active",
+                "open": 0,
+                "prior": 0
+              }
+            ],
+            "resumed": false
+          }
+        ]
+      }
+    },
+    {
+      "stamp": "27 Dec 2026, 09:41:26 IST",
+      "files": {
+        "services": {
+          "type": "services",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "radio",
+              "end": "2026-11-30",
+              "confirmation": "LR-404"
+            },
+            {
+              "id": "atlas",
+              "end": null,
+              "confirmation": null
+            }
+          ]
+        },
+        "charges": {
+          "type": "charges",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "T-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463,
+              "receipt": "R-71"
+            },
+            {
+              "id": "T-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463,
+              "receipt": "R-72"
+            },
+            {
+              "id": "T-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925,
+              "receipt": "R-73"
+            }
+          ]
+        },
+        "receipts": {
+          "type": "receipts",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "R-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463
+            },
+            {
+              "id": "R-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463
+            },
+            {
+              "id": "R-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925
+            }
+          ]
+        },
+        "credits": {
+          "type": "credits",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "F-71",
+              "plan": "radio",
+              "date": "2026-12-26",
+              "cents": 1001,
+              "refundOf": "T-72"
+            },
+            {
+              "id": "F-72",
+              "plan": "radio",
+              "date": "2026-12-29",
+              "cents": 4462,
+              "refundOf": "T-71"
+            }
+          ],
+          "asOf": "2026-12-31"
+        }
+      },
+      "state": {
+        "last": {
+          "asOf": "2026-12-30",
+          "currency": "USD",
+          "plans": [
+            {
+              "id": "radio",
+              "end": "2026-11-30",
+              "confirmation": "LR-404",
+              "name": "Lantern Radio"
+            },
+            {
+              "id": "atlas",
+              "end": null,
+              "confirmation": null,
+              "name": "Atlas Maps"
+            }
+          ],
+          "entries": [
+            {
+              "id": "T-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463,
+              "receipt": "R-71"
+            },
+            {
+              "id": "T-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463,
+              "receipt": "R-72"
+            },
+            {
+              "id": "T-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925,
+              "receipt": "R-73"
+            },
+            {
+              "id": "F-71",
+              "plan": "radio",
+              "date": "2026-12-26",
+              "cents": -1001,
+              "refundOf": "T-72"
+            },
+            {
+              "id": "F-72",
+              "plan": "radio",
+              "date": "2026-12-29",
+              "cents": -4462,
+              "refundOf": "T-72"
+            }
+          ]
+        },
+        "hold": {
+          "asOf": "2026-12-31",
+          "issues": [
+            {
+              "id": "F-72",
+              "before": {
+                "id": "F-72",
+                "plan": "radio",
+                "date": "2026-12-29",
+                "cents": -4462,
+                "refundOf": "T-72"
+              },
+              "after": {
+                "id": "F-72",
+                "plan": "radio",
+                "date": "2026-12-29",
+                "cents": -4462,
+                "refundOf": "T-71"
+              }
+            }
+          ]
+        },
+        "history": [
+          {
+            "asOf": "2026-12-27",
+            "count": 4,
+            "gross": 5463,
+            "returned": 1001,
+            "open": 4462,
+            "cleared": [],
+            "revised": [],
+            "decisions": [
+              {
+                "plan": "radio",
+                "action": "ready",
+                "open": 4462,
+                "prior": 0
+              },
+              {
+                "plan": "atlas",
+                "action": "active",
+                "open": 0,
+                "prior": 0
+              }
+            ],
+            "resumed": false
+          },
+          {
+            "asOf": "2026-12-30",
+            "count": 5,
+            "gross": 5463,
+            "returned": 5463,
+            "open": 0,
+            "cleared": [
+              "T-72"
+            ],
+            "revised": [],
+            "decisions": [
+              {
+                "plan": "radio",
+                "action": "withdrawn",
+                "open": 0,
+                "prior": 4462
+              },
+              {
+                "plan": "atlas",
+                "action": "active",
+                "open": 0,
+                "prior": 0
+              }
+            ],
+            "resumed": false
+          }
+        ]
+      }
+    },
+    {
+      "stamp": "27 Dec 2026, 09:41:33 IST",
+      "files": {
+        "services": {
+          "type": "services",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "radio",
+              "end": "2026-11-30",
+              "confirmation": "LR-404"
+            },
+            {
+              "id": "atlas",
+              "end": null,
+              "confirmation": null
+            }
+          ]
+        },
+        "charges": {
+          "type": "charges",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "T-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463,
+              "receipt": "R-71"
+            },
+            {
+              "id": "T-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463,
+              "receipt": "R-72"
+            },
+            {
+              "id": "T-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925,
+              "receipt": "R-73"
+            }
+          ]
+        },
+        "receipts": {
+          "type": "receipts",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "R-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463
+            },
+            {
+              "id": "R-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463
+            },
+            {
+              "id": "R-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925
+            }
+          ]
+        },
+        "credits": {
+          "type": "credits",
+          "bundle": "V-27",
+          "rows": [
+            {
+              "id": "F-71",
+              "plan": "radio",
+              "date": "2026-12-26",
+              "cents": 1001,
+              "refundOf": "T-72"
+            },
+            {
+              "id": "F-72",
+              "plan": "radio",
+              "date": "2026-12-29",
+              "cents": 4462,
+              "refundOf": "T-72"
+            }
+          ],
+          "asOf": "2027-01-01"
+        }
+      },
+      "state": {
+        "last": {
+          "asOf": "2027-01-01",
+          "currency": "USD",
+          "plans": [
+            {
+              "id": "radio",
+              "end": "2026-11-30",
+              "confirmation": "LR-404",
+              "name": "Lantern Radio"
+            },
+            {
+              "id": "atlas",
+              "end": null,
+              "confirmation": null,
+              "name": "Atlas Maps"
+            }
+          ],
+          "entries": [
+            {
+              "id": "T-71",
+              "plan": "radio",
+              "date": "2026-11-11",
+              "cents": 5463,
+              "receipt": "R-71"
+            },
+            {
+              "id": "T-72",
+              "plan": "radio",
+              "date": "2026-12-11",
+              "cents": 5463,
+              "receipt": "R-72"
+            },
+            {
+              "id": "T-73",
+              "plan": "atlas",
+              "date": "2026-12-12",
+              "cents": 925,
+              "receipt": "R-73"
+            },
+            {
+              "id": "F-71",
+              "plan": "radio",
+              "date": "2026-12-26",
+              "cents": -1001,
+              "refundOf": "T-72"
+            },
+            {
+              "id": "F-72",
+              "plan": "radio",
+              "date": "2026-12-29",
+              "cents": -4462,
+              "refundOf": "T-72"
+            }
+          ]
+        },
+        "hold": null,
+        "history": [
+          {
+            "asOf": "2026-12-27",
+            "count": 4,
+            "gross": 5463,
+            "returned": 1001,
+            "open": 4462,
+            "cleared": [],
+            "revised": [],
+            "decisions": [
+              {
+                "plan": "radio",
+                "action": "ready",
+                "open": 4462,
+                "prior": 0
+              },
+              {
+                "plan": "atlas",
+                "action": "active",
+                "open": 0,
+                "prior": 0
+              }
+            ],
+            "resumed": false
+          },
+          {
+            "asOf": "2026-12-30",
+            "count": 5,
+            "gross": 5463,
+            "returned": 5463,
+            "open": 0,
+            "cleared": [
+              "T-72"
+            ],
+            "revised": [],
+            "decisions": [
+              {
+                "plan": "radio",
+                "action": "withdrawn",
+                "open": 0,
+                "prior": 4462
+              },
+              {
+                "plan": "atlas",
+                "action": "active",
+                "open": 0,
+                "prior": 0
+              }
+            ],
+            "resumed": false
+          },
+          {
+            "asOf": "2027-01-01",
+            "count": 5,
+            "gross": 5463,
+            "returned": 5463,
+            "open": 0,
+            "cleared": [],
+            "revised": [],
+            "decisions": [
+              {
+                "plan": "radio",
+                "action": "refunded",
+                "open": 0,
+                "prior": 0
+              },
+              {
+                "plan": "atlas",
+                "action": "active",
+                "open": 0,
+                "prior": 0
+              }
+            ],
+            "resumed": true
+          }
+        ]
+      }
+    }
+  ],
+  "denied": "27 Dec 2026, 09:42:06 IST"
+}

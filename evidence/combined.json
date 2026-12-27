@@ -1,0 +1,860 @@
+{
+  "timing": {
+    "sleepBefore": 1798347666725,
+    "sleepAfter": 1798347707520,
+    "scheduled": 1798347780000,
+    "triggered": 1798347780000,
+    "completed": 1798347784000,
+    "exitCode": 0,
+    "asleepAgain": 1798347806806,
+    "timersRemaining": 0
+  },
+  "events": [
+    {
+      "index": 1,
+      "started": 1798347634509,
+      "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+      "before": null,
+      "gets": 12,
+      "successes": 12,
+      "documents": {
+        "services": {
+          "modified": 1798347462000,
+          "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+          "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+          "revision": "initial"
+        },
+        "charges": {
+          "modified": 1798347463000,
+          "sha256": "f0fac68378f9ee511d99f4f03d6034ac726e9d8ed7d17dc0e735ddb459cd6774",
+          "sha1": "7102ee5ba25559ae1cc68c2dc33d7d5cbfde5837",
+          "revision": "initial"
+        },
+        "receipts": {
+          "modified": 1798347462000,
+          "sha256": "73f89319797e024e9a6537a40e2e638ca5ef204feb83adca16074d4bfd46374f",
+          "sha1": "5e660a987d9f5e1787f721b15400ffd78f9b6fe8",
+          "revision": "initial"
+        },
+        "credits": {
+          "modified": 1798347463000,
+          "sha256": "6e53f06cf6388823f68508bbbb98e3d98e44d09dffca1ee19dae320ea379442e",
+          "sha1": "acb4318bef232d8962bc1862f55d9d1fe46ced1e",
+          "revision": "initial"
+        }
+      },
+      "open": 4978,
+      "outcome": "ready",
+      "changes": [],
+      "draftFor": [
+        "T-72"
+      ],
+      "after": "d78370b1bc35c460ece95f41f33c78299c140fddfe36c75afdb1f83779c8aeb1",
+      "inquiry": true,
+      "finished": 1798347638139
+    },
+    {
+      "index": 2,
+      "started": 1798347781302,
+      "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+      "before": "d78370b1bc35c460ece95f41f33c78299c140fddfe36c75afdb1f83779c8aeb1",
+      "gets": 12,
+      "successes": 12,
+      "documents": {
+        "services": {
+          "modified": 1798347462000,
+          "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+          "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+          "revision": "same"
+        },
+        "charges": {
+          "modified": 1798347463000,
+          "sha256": "f0fac68378f9ee511d99f4f03d6034ac726e9d8ed7d17dc0e735ddb459cd6774",
+          "sha1": "7102ee5ba25559ae1cc68c2dc33d7d5cbfde5837",
+          "revision": "same"
+        },
+        "receipts": {
+          "modified": 1798347462000,
+          "sha256": "73f89319797e024e9a6537a40e2e638ca5ef204feb83adca16074d4bfd46374f",
+          "sha1": "5e660a987d9f5e1787f721b15400ffd78f9b6fe8",
+          "revision": "same"
+        },
+        "credits": {
+          "modified": 1798347694000,
+          "sha256": "12d869038b090b1244e24cb9ce0b098eb11ca7440f88465aaccebd41281ca9bc",
+          "sha1": "db7638ae841d89e9729a12706cef9ebd60710584",
+          "revision": "new"
+        }
+      },
+      "open": 0,
+      "outcome": "withdrawn",
+      "changes": [],
+      "draftFor": [],
+      "after": "9d857b0cb151c0a52796fd14a0eff5fb9ae066d75c61f60820bb0fab9155f146",
+      "inquiry": false,
+      "finished": 1798347784834
+    },
+    {
+      "index": 3,
+      "started": 1798347844441,
+      "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+      "before": "9d857b0cb151c0a52796fd14a0eff5fb9ae066d75c61f60820bb0fab9155f146",
+      "gets": 12,
+      "successes": 12,
+      "documents": {
+        "services": {
+          "modified": 1798347462000,
+          "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+          "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+          "revision": "same"
+        },
+        "charges": {
+          "modified": 1798347463000,
+          "sha256": "f0fac68378f9ee511d99f4f03d6034ac726e9d8ed7d17dc0e735ddb459cd6774",
+          "sha1": "7102ee5ba25559ae1cc68c2dc33d7d5cbfde5837",
+          "revision": "same"
+        },
+        "receipts": {
+          "modified": 1798347462000,
+          "sha256": "73f89319797e024e9a6537a40e2e638ca5ef204feb83adca16074d4bfd46374f",
+          "sha1": "5e660a987d9f5e1787f721b15400ffd78f9b6fe8",
+          "revision": "same"
+        },
+        "credits": {
+          "modified": 1798347834000,
+          "sha256": "1edd9582e875203a900e8329467f268dfe157cad831e379e5610546831a21853",
+          "sha1": "f1fd9faa4d1176735763fcc3643d683e334863e3",
+          "revision": "new"
+        }
+      },
+      "open": 0,
+      "outcome": "hold",
+      "changes": [
+        "F-72"
+      ],
+      "draftFor": [],
+      "after": "60e4f2d408266b6b83c681f2a58af8d72d7be48e95cf7a413d188d2096a4cc4c",
+      "inquiry": false,
+      "finished": 1798347847763
+    },
+    {
+      "index": 4,
+      "started": 1798347870835,
+      "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+      "before": "60e4f2d408266b6b83c681f2a58af8d72d7be48e95cf7a413d188d2096a4cc4c",
+      "gets": 12,
+      "successes": 12,
+      "documents": {
+        "services": {
+          "modified": 1798347462000,
+          "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+          "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+          "revision": "same"
+        },
+        "charges": {
+          "modified": 1798347463000,
+          "sha256": "f0fac68378f9ee511d99f4f03d6034ac726e9d8ed7d17dc0e735ddb459cd6774",
+          "sha1": "7102ee5ba25559ae1cc68c2dc33d7d5cbfde5837",
+          "revision": "same"
+        },
+        "receipts": {
+          "modified": 1798347462000,
+          "sha256": "73f89319797e024e9a6537a40e2e638ca5ef204feb83adca16074d4bfd46374f",
+          "sha1": "5e660a987d9f5e1787f721b15400ffd78f9b6fe8",
+          "revision": "same"
+        },
+        "credits": {
+          "modified": 1798347858000,
+          "sha256": "e2637052d8ec74267847bbc988f6ec8309c61a6bd975ae3624d4a1ea6a235a17",
+          "sha1": "3c78289d6d4f20ed1b1443456dc6bedfed068695",
+          "revision": "new"
+        }
+      },
+      "open": 0,
+      "outcome": "corrected",
+      "changes": [],
+      "draftFor": [],
+      "after": "2aa7bf5ec903a35c51380f72feedc579e03bb80b5be8f78fa7a0c034c5dd3c18",
+      "inquiry": false,
+      "finished": 1798347874359
+    },
+    {
+      "index": 5,
+      "started": 1798347893226,
+      "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+      "before": "2aa7bf5ec903a35c51380f72feedc579e03bb80b5be8f78fa7a0c034c5dd3c18",
+      "gets": 12,
+      "successes": 12,
+      "documents": {
+        "services": {
+          "modified": 1798347462000,
+          "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+          "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+          "revision": "same"
+        },
+        "charges": {
+          "modified": 1798347463000,
+          "sha256": "f0fac68378f9ee511d99f4f03d6034ac726e9d8ed7d17dc0e735ddb459cd6774",
+          "sha1": "7102ee5ba25559ae1cc68c2dc33d7d5cbfde5837",
+          "revision": "same"
+        },
+        "receipts": {
+          "modified": 1798347885000,
+          "sha256": "925858491d98abfcfd2a700deaeead4358725ebe3129136a997d3beccbea40fb",
+          "sha1": "3c1c01b2e31a38b352e920cb82d8d11fecde3caf",
+          "revision": "new"
+        },
+        "credits": {
+          "modified": 1798347858000,
+          "sha256": "e2637052d8ec74267847bbc988f6ec8309c61a6bd975ae3624d4a1ea6a235a17",
+          "sha1": "3c78289d6d4f20ed1b1443456dc6bedfed068695",
+          "revision": "same"
+        }
+      },
+      "outcome": "receipt mismatch",
+      "draftFor": [],
+      "after": "2aa7bf5ec903a35c51380f72feedc579e03bb80b5be8f78fa7a0c034c5dd3c18",
+      "inquiry": false,
+      "finished": 1798347896738
+    },
+    {
+      "index": 6,
+      "started": 1798347922127,
+      "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+      "before": "2aa7bf5ec903a35c51380f72feedc579e03bb80b5be8f78fa7a0c034c5dd3c18",
+      "gets": 12,
+      "successes": 12,
+      "documents": {
+        "services": {
+          "modified": 1798347462000,
+          "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+          "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+          "revision": "same"
+        },
+        "charges": {
+          "modified": 1798347909000,
+          "sha256": "47ef6b33d02ffab09b3952d9229eb0edc539b5aa3a41e49505903a51225fa33a",
+          "sha1": "4139ae2672974c7c9599b911eac80683570dfa2c",
+          "revision": "new"
+        },
+        "receipts": {
+          "modified": 1798347909000,
+          "sha256": "27bc214c76c4e3fd4485362f02ebb1c9e49cb232a68007d19ec509d3bc34a38b",
+          "sha1": "574bd4446b678a51b2d14f1f89a2dc476b8c99fe",
+          "revision": "new"
+        },
+        "credits": {
+          "modified": 1798347858000,
+          "sha256": "e2637052d8ec74267847bbc988f6ec8309c61a6bd975ae3624d4a1ea6a235a17",
+          "sha1": "3c78289d6d4f20ed1b1443456dc6bedfed068695",
+          "revision": "same"
+        }
+      },
+      "open": 4978,
+      "outcome": "reopened",
+      "changes": [],
+      "draftFor": [
+        "T-74"
+      ],
+      "after": "025593b99a375bf56e6ce863074841d2df14734da6f5ec3221cc6bce7b21d2b5",
+      "inquiry": true,
+      "finished": 1798347925545
+    },
+    {
+      "index": 7,
+      "started": 1798347994371,
+      "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+      "before": "025593b99a375bf56e6ce863074841d2df14734da6f5ec3221cc6bce7b21d2b5",
+      "gets": 0,
+      "successes": 0,
+      "outcome": "denied",
+      "draftFor": [],
+      "after": "025593b99a375bf56e6ce863074841d2df14734da6f5ec3221cc6bce7b21d2b5",
+      "inquiry": false,
+      "finished": 1798347994457
+    }
+  ],
+  "files": [
+    {
+      "services": {
+        "type": "services",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "radio",
+            "end": "2026-11-30",
+            "confirmation": "LR-404"
+          },
+          {
+            "id": "atlas",
+            "end": null,
+            "confirmation": null
+          }
+        ]
+      },
+      "charges": {
+        "type": "charges",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "T-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979,
+            "receipt": "R-71"
+          },
+          {
+            "id": "T-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979,
+            "receipt": "R-72"
+          },
+          {
+            "id": "T-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925,
+            "receipt": "R-73"
+          }
+        ]
+      },
+      "receipts": {
+        "type": "receipts",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "R-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925
+          }
+        ]
+      },
+      "credits": {
+        "type": "credits",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "F-71",
+            "plan": "radio",
+            "date": "2026-12-14",
+            "cents": 1001,
+            "refundOf": "T-72"
+          }
+        ],
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "services": {
+        "type": "services",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "radio",
+            "end": "2026-11-30",
+            "confirmation": "LR-404"
+          },
+          {
+            "id": "atlas",
+            "end": null,
+            "confirmation": null
+          }
+        ]
+      },
+      "charges": {
+        "type": "charges",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "T-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979,
+            "receipt": "R-71"
+          },
+          {
+            "id": "T-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979,
+            "receipt": "R-72"
+          },
+          {
+            "id": "T-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925,
+            "receipt": "R-73"
+          }
+        ]
+      },
+      "receipts": {
+        "type": "receipts",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "R-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925
+          }
+        ]
+      },
+      "credits": {
+        "type": "credits",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "F-71",
+            "plan": "radio",
+            "date": "2026-12-14",
+            "cents": 1001,
+            "refundOf": "T-72"
+          },
+          {
+            "id": "F-72",
+            "plan": "radio",
+            "date": "2026-12-16",
+            "cents": 3923,
+            "refundOf": "T-72"
+          },
+          {
+            "id": "F-73",
+            "plan": "radio",
+            "date": "2026-12-18",
+            "cents": 1055,
+            "refundOf": "T-72"
+          }
+        ],
+        "asOf": "2026-12-18"
+      }
+    },
+    {
+      "services": {
+        "type": "services",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "radio",
+            "end": "2026-11-30",
+            "confirmation": "LR-404"
+          },
+          {
+            "id": "atlas",
+            "end": null,
+            "confirmation": null
+          }
+        ]
+      },
+      "charges": {
+        "type": "charges",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "T-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979,
+            "receipt": "R-71"
+          },
+          {
+            "id": "T-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979,
+            "receipt": "R-72"
+          },
+          {
+            "id": "T-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925,
+            "receipt": "R-73"
+          }
+        ]
+      },
+      "receipts": {
+        "type": "receipts",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "R-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925
+          }
+        ]
+      },
+      "credits": {
+        "type": "credits",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "F-71",
+            "plan": "radio",
+            "date": "2026-12-14",
+            "cents": 1001,
+            "refundOf": "T-72"
+          },
+          {
+            "id": "F-72",
+            "plan": "radio",
+            "date": "2026-12-16",
+            "cents": 3923,
+            "refundOf": "T-71"
+          },
+          {
+            "id": "F-73",
+            "plan": "radio",
+            "date": "2026-12-18",
+            "cents": 1055,
+            "refundOf": "T-72"
+          }
+        ],
+        "asOf": "2026-12-19"
+      }
+    },
+    {
+      "services": {
+        "type": "services",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "radio",
+            "end": "2026-11-30",
+            "confirmation": "LR-404"
+          },
+          {
+            "id": "atlas",
+            "end": null,
+            "confirmation": null
+          }
+        ]
+      },
+      "charges": {
+        "type": "charges",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "T-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979,
+            "receipt": "R-71"
+          },
+          {
+            "id": "T-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979,
+            "receipt": "R-72"
+          },
+          {
+            "id": "T-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925,
+            "receipt": "R-73"
+          }
+        ]
+      },
+      "receipts": {
+        "type": "receipts",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "R-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925
+          }
+        ]
+      },
+      "credits": {
+        "type": "credits",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "F-71",
+            "plan": "radio",
+            "date": "2026-12-14",
+            "cents": 1001,
+            "refundOf": "T-72"
+          },
+          {
+            "id": "F-72",
+            "plan": "radio",
+            "date": "2026-12-16",
+            "cents": 3923,
+            "refundOf": "T-72"
+          },
+          {
+            "id": "F-73",
+            "plan": "radio",
+            "date": "2026-12-18",
+            "cents": 1055,
+            "refundOf": "T-72"
+          }
+        ],
+        "asOf": "2026-12-20"
+      }
+    },
+    {
+      "services": {
+        "type": "services",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "radio",
+            "end": "2026-11-30",
+            "confirmation": "LR-404"
+          },
+          {
+            "id": "atlas",
+            "end": null,
+            "confirmation": null
+          }
+        ]
+      },
+      "charges": {
+        "type": "charges",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "T-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979,
+            "receipt": "R-71"
+          },
+          {
+            "id": "T-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979,
+            "receipt": "R-72"
+          },
+          {
+            "id": "T-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925,
+            "receipt": "R-73"
+          }
+        ]
+      },
+      "receipts": {
+        "type": "receipts",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "R-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5980
+          },
+          {
+            "id": "R-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925
+          }
+        ]
+      },
+      "credits": {
+        "type": "credits",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "F-71",
+            "plan": "radio",
+            "date": "2026-12-14",
+            "cents": 1001,
+            "refundOf": "T-72"
+          },
+          {
+            "id": "F-72",
+            "plan": "radio",
+            "date": "2026-12-16",
+            "cents": 3923,
+            "refundOf": "T-72"
+          },
+          {
+            "id": "F-73",
+            "plan": "radio",
+            "date": "2026-12-18",
+            "cents": 1055,
+            "refundOf": "T-72"
+          }
+        ],
+        "asOf": "2026-12-20"
+      }
+    },
+    {
+      "services": {
+        "type": "services",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "radio",
+            "end": "2026-11-30",
+            "confirmation": "LR-404"
+          },
+          {
+            "id": "atlas",
+            "end": null,
+            "confirmation": null
+          }
+        ]
+      },
+      "charges": {
+        "type": "charges",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "T-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979,
+            "receipt": "R-71"
+          },
+          {
+            "id": "T-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979,
+            "receipt": "R-72"
+          },
+          {
+            "id": "T-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925,
+            "receipt": "R-73"
+          },
+          {
+            "id": "T-74",
+            "plan": "radio",
+            "date": "2026-12-20",
+            "cents": 4978,
+            "receipt": "R-74"
+          }
+        ]
+      },
+      "receipts": {
+        "type": "receipts",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "R-71",
+            "plan": "radio",
+            "date": "2026-11-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-72",
+            "plan": "radio",
+            "date": "2026-12-11",
+            "cents": 5979
+          },
+          {
+            "id": "R-73",
+            "plan": "atlas",
+            "date": "2026-12-12",
+            "cents": 925
+          },
+          {
+            "id": "R-74",
+            "plan": "radio",
+            "date": "2026-12-20",
+            "cents": 4978
+          }
+        ]
+      },
+      "credits": {
+        "type": "credits",
+        "bundle": "V-28",
+        "rows": [
+          {
+            "id": "F-71",
+            "plan": "radio",
+            "date": "2026-12-14",
+            "cents": 1001,
+            "refundOf": "T-72"
+          },
+          {
+            "id": "F-72",
+            "plan": "radio",
+            "date": "2026-12-16",
+            "cents": 3923,
+            "refundOf": "T-72"
+          },
+          {
+            "id": "F-73",
+            "plan": "radio",
+            "date": "2026-12-18",
+            "cents": 1055,
+            "refundOf": "T-72"
+          }
+        ],
+        "asOf": "2026-12-20"
+      }
+    }
+  ]
+}

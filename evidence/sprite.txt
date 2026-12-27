@@ -1,0 +1,33 @@
+Synthetic data on Fly Sprites 2 | Private runtime check
+26 Dec 2026 2:49:38 PM IST | flyctl v0.5.42
+No Box grant during this check
+Input from local synthetic samples on the remote disk
+v26.10.0
+Local file checked 2026-12-26 | 14 rows | $60.00 after cancellation | $42.00 refunded | $18.00 open | Aurora TV ready / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2026-12-29 | 15 rows | $60.00 after cancellation | $48.00 refunded | $12.00 open | Aurora TV updated / Snowglobe Studio refunded / Evergreen Backup active
+No authorized Box gateway on this Sprite
+PASS - no grant, no state, no fallback
+26 Dec 2026 2:50:05 PM IST | Sprite reported suspended before checking the next statement
+Reused the same state directory and started new processes
+Local file checked 2027-01-05 | 16 rows | $60.00 after cancellation | $60.00 refunded | $0.00 open | Aurora TV withdrawn / Snowglobe Studio refunded / Evergreen Backup active
+Local file unchanged 2027-01-05 | 16 rows | $60.00 after cancellation | $60.00 refunded | $0.00 open | Aurora TV withdrawn / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2027-01-06 | HOLD | Changed evidence: AR-01 | Last verified 2027-01-05 | no draft
+Synthetic files on disk • no connector request • $7.43 comparison
+
+Branch reopened
+Local file checked 2026-12-26 | 14 rows | $60.00 after cancellation | $42.00 refunded | $18.00 open | Aurora TV ready / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2026-12-29 | 15 rows | $60.00 after cancellation | $52.57 refunded | $7.43 open | Aurora TV updated / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2027-01-05 | 16 rows | $60.00 after cancellation | $60.00 refunded | $0.00 open | Aurora TV withdrawn / Snowglobe Studio refunded / Evergreen Backup active
+Local file unchanged 2027-01-05 | 16 rows | $60.00 after cancellation | $60.00 refunded | $0.00 open | Aurora TV withdrawn / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2027-01-06 | 17 rows | $67.43 after cancellation | $60.00 refunded | $7.43 open | Aurora TV reopened / Snowglobe Studio refunded / Evergreen Backup active
+Latest statement alone $7.43 | draft reopened
+
+Branch held
+Local file checked 2026-12-26 | 14 rows | $60.00 after cancellation | $42.00 refunded | $18.00 open | Aurora TV ready / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2026-12-29 | 15 rows | $60.00 after cancellation | $52.57 refunded | $7.43 open | Aurora TV updated / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2027-01-05 | 16 rows | $60.00 after cancellation | $60.00 refunded | $0.00 open | Aurora TV withdrawn / Snowglobe Studio refunded / Evergreen Backup active
+Local file unchanged 2027-01-05 | 16 rows | $60.00 after cancellation | $60.00 refunded | $0.00 open | Aurora TV withdrawn / Snowglobe Studio refunded / Evergreen Backup active
+Local file checked 2027-01-06 | HOLD | Changed evidence: AR-01 | Last verified 2027-01-05 | no draft
+Latest statement alone $7.43 | draft suppressed
+
+PASS • 10 separate agent processes

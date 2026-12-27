@@ -1,0 +1,11 @@
+node_modules/
+.runs/
+*.tmp
+*.log
+.env*
+box-demo.html
+evidence/*.webm
+evidence/*.mp4
+!evidence/ghost-demo.mp4
+inbox.json
+*.zip

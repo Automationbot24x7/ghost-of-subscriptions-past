@@ -1,0 +1,5 @@
+PASS  project signatures over the second trace and timing records
+PASS  independent scheduled wake, $8.93 for T-72 alone, browser credit bytes and 16 file comparisons
+PASS  two- and three-check traces match. One cent more fails.
+PASS  one more changed byte in version 4 held both credits and left no draft.
+Private trial export. No independent provider attestation.

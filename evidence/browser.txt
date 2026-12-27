@@ -1,0 +1,9 @@
+Headless Chrome 159.0.8154.113
+Checked open, partial, withdrawal, changed link, restart, history, ledger, help, subscriptions, Box replay, keyboard, dialog fit, cents, memory toggle, intact document, genuine new charge and direct link. Desktop downloads matched expected bytes in both modes and the downloaded file reproduced the hold in six local processes.
+1366 x 850 passed / offline / 0 page errors / 0 external requests
+390 x 844 passed / offline / 0 page errors / 0 external requests
+320 x 700 passed / offline / 0 page errors / 0 external requests
+768 x 1024 passed / offline / 0 page errors / 0 external requests
+960 x 820 passed / offline / 0 page errors / 0 external requests
+1280 x 720 passed / offline / 0 page errors / 0 external requests
+1920 x 1080 passed / offline / 0 page errors / 0 external requests

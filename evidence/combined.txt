@@ -1,0 +1,5 @@
+PASS  Ed25519 project signature over the redacted release file
+PASS  scheduled check, credit revision during sleep, 24 content comparisons and six ledger decisions
+PASS  access refusal left history intact, zero requests, zero drafts
+PASS  one changed byte detected in check 3, with consequences for check 4
+Checks on exported records only. No external calls or independent provider attestation.

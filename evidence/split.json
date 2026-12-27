@@ -1,0 +1,131 @@
+[
+  {
+    "index": 1,
+    "started": 1798349527708,
+    "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+    "before": null,
+    "gets": 12,
+    "successes": 12,
+    "documents": {
+      "services": {
+        "modified": 1798349341000,
+        "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+        "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+        "revision": "initial"
+      },
+      "charges": {
+        "modified": 1798349341000,
+        "sha256": "f0fac68378f9ee511d99f4f03d6034ac726e9d8ed7d17dc0e735ddb459cd6774",
+        "sha1": "7102ee5ba25559ae1cc68c2dc33d7d5cbfde5837",
+        "revision": "initial"
+      },
+      "receipts": {
+        "modified": 1798349342000,
+        "sha256": "73f89319797e024e9a6537a40e2e638ca5ef204feb83adca16074d4bfd46374f",
+        "sha1": "5e660a987d9f5e1787f721b15400ffd78f9b6fe8",
+        "revision": "initial"
+      },
+      "credits": {
+        "modified": 1798349341000,
+        "sha256": "6e53f06cf6388823f68508bbbb98e3d98e44d09dffca1ee19dae320ea379442e",
+        "sha1": "acb4318bef232d8962bc1862f55d9d1fe46ced1e",
+        "revision": "initial"
+      }
+    },
+    "open": 4978,
+    "outcome": "ready",
+    "changes": [],
+    "draftFor": [
+      "T-72"
+    ],
+    "after": "3df135692275dcbf3ce336430d6a424221b9e8e12fbffc650353b0e0c003da02",
+    "inquiry": true,
+    "finished": 1798349531237
+  },
+  {
+    "index": 2,
+    "started": 1798349701525,
+    "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+    "before": "3df135692275dcbf3ce336430d6a424221b9e8e12fbffc650353b0e0c003da02",
+    "gets": 12,
+    "successes": 12,
+    "documents": {
+      "services": {
+        "modified": 1798349341000,
+        "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+        "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+        "revision": "same"
+      },
+      "charges": {
+        "modified": 1798349341000,
+        "sha256": "f0fac68378f9ee511d99f4f03d6034ac726e9d8ed7d17dc0e735ddb459cd6774",
+        "sha1": "7102ee5ba25559ae1cc68c2dc33d7d5cbfde5837",
+        "revision": "same"
+      },
+      "receipts": {
+        "modified": 1798349342000,
+        "sha256": "73f89319797e024e9a6537a40e2e638ca5ef204feb83adca16074d4bfd46374f",
+        "sha1": "5e660a987d9f5e1787f721b15400ffd78f9b6fe8",
+        "revision": "same"
+      },
+      "credits": {
+        "modified": 1798349576000,
+        "sha256": "4b4038b32677e63133e5b8010cb1ac6ef455c277f1e0f5826787270872041e20",
+        "sha1": "ffa54fd6b021981f8efd96766965910d76fccbf5",
+        "revision": "new"
+      }
+    },
+    "open": 893,
+    "outcome": "updated",
+    "changes": [],
+    "draftFor": [
+      "T-72"
+    ],
+    "after": "c747704575c2ef043f744131aced4919ec369748b767bfffc5e19f049d8cac86",
+    "inquiry": true,
+    "finished": 1798349705039
+  },
+  {
+    "index": 3,
+    "started": 1798349785725,
+    "engine": "c798a71c5dbf6c2081df4418c1f0f402b3ce91b6ec0354a071513f9d684c6549",
+    "before": "c747704575c2ef043f744131aced4919ec369748b767bfffc5e19f049d8cac86",
+    "gets": 12,
+    "successes": 12,
+    "documents": {
+      "services": {
+        "modified": 1798349341000,
+        "sha256": "12ee460ebdd784938787ec442aa22d13092901ae4cfde5d020934249a2a084dd",
+        "sha1": "8717ad89ee709453b10c12ea6bad485b40a34941",
+        "revision": "same"
+      },
+      "charges": {
+        "modified": 1798349341000,
+        "sha256": "f0fac68378f9ee511d99f4f03d6034ac726e9d8ed7d17dc0e735ddb459cd6774",
+        "sha1": "7102ee5ba25559ae1cc68c2dc33d7d5cbfde5837",
+        "revision": "same"
+      },
+      "receipts": {
+        "modified": 1798349342000,
+        "sha256": "73f89319797e024e9a6537a40e2e638ca5ef204feb83adca16074d4bfd46374f",
+        "sha1": "5e660a987d9f5e1787f721b15400ffd78f9b6fe8",
+        "revision": "same"
+      },
+      "credits": {
+        "modified": 1798349773000,
+        "sha256": "fca25f0bb9a42feeea3207e344f0b385bd784f1e20fefd85b1dde1bdeb86166c",
+        "sha1": "61f27e7133c6c4d4f2017f3dfd1aeb8b3e4f6c9c",
+        "revision": "new"
+      }
+    },
+    "open": 893,
+    "outcome": "hold",
+    "changes": [
+      "F-72"
+    ],
+    "draftFor": [],
+    "after": "3ae8abea7f13146c50d28363235544a5a5ceb3ee899497c424eea53f54fe633a",
+    "inquiry": false,
+    "finished": 1798349789032
+  }
+]

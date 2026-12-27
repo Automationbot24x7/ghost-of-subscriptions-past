@@ -1,0 +1,4 @@
+Local HTTP check under /ghost-of-subscriptions-past/
+docs contains only index.html and .nojekyll. HTML matches the offline build.
+PASS /ghost-of-subscriptions-past/ | one document | interactions offline | no other HTTP requests or errors
+PASS /ghost-of-subscriptions-past/index.html | one document | interactions offline | no other HTTP requests or errors

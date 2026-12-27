@@ -1,0 +1,13 @@
+27 Dec 2026, 09:40:45 IST | services v1 | POST 201 created
+27 Dec 2026, 09:40:46 IST | charges v1 | POST 201 created
+27 Dec 2026, 09:40:47 IST | receipts v1 | POST 201 created
+27 Dec 2026, 09:40:48 IST | credits v1 | POST 201 created
+27 Dec 2026, 09:40:50 IST | 4 GET 200 | credits v1 | 4462 cents | question ready
+27 Dec 2026, 09:40:51 IST | credits v2 | POST 201 same file, new version
+27 Dec 2026, 09:41:12 IST | Fly status suspended | credits v2 waiting in Box
+27 Dec 2026, 09:41:19 IST | 4 GET 200 | credits v2 | 0 cents | withdrawn
+27 Dec 2026, 09:41:20 IST | credits v3 | POST 201 same file, new version
+27 Dec 2026, 09:41:26 IST | 4 GET 200 | credits v3 | 0 cents | hold, no draft
+27 Dec 2026, 09:41:27 IST | credits v4 | POST 201 same file, new version
+27 Dec 2026, 09:41:33 IST | 4 GET 200 | credits v4 | 0 cents | corrected, no draft
+27 Dec 2026, 09:42:06 IST | PASS | discovery denied before HTTP, unchanged evidence, no draft

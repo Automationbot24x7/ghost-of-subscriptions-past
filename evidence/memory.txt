@@ -1,0 +1,15 @@
+Local disk proof with synthetic inputs. No Box calls.
+
+Moved refund | $7.43
+Identical final input in both directories | 2170 bytes
+No history | draft ready for A-12 | $7.43
+Three earlier statements | AR-01 moved from A-12 to A-10 | hold, no draft | verified $0.00
+Repeat after restart | saved decision unchanged
+
+New charge | $7.43
+Identical final input in both directories | 2274 bytes
+No history | draft ready for A-01 | $7.43
+Three earlier statements | draft reopened for A-01 alone | $7.43
+Repeat after restart | saved decision unchanged
+
+PASS | 12 independent agent processes
